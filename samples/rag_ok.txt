@@ -1,0 +1,4 @@
+# P0 holds R0, P1 wants R0 (waits) but nobody is in a circle
+2 2
+R0 P0
+P1 R0

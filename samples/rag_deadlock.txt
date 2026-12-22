@@ -1,0 +1,6 @@
+# P0 holds R0 and wants R1; P1 holds R1 and wants R0
+2 2
+R0 P0
+R1 P1
+P0 R1
+P1 R0
